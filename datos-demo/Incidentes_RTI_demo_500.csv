@@ -1,0 +1,501 @@
+ID,Fecha de Interrupcion,Hora de Inicio,Hora de Culminacion,Duracion,Aplicacion Interrumpida,Categoria de Incidente,Proceso de Negocio Afectado,Proceso Tecnologico Afectado,Criticidad,Prioridad
+INC-2026-0001,02/01/2026,18:54:00,23:53:00,04:59:00,Core Bancario,Mantenimiento no planificado,Apertura de Cuentas,Middleware,Alta,Alta
+INC-2026-0002,03/01/2026,10:13:00,10:54:00,00:41:00,POS,Falla de Infraestructura,Pagos,Base de Datos,Media,Media
+INC-2026-0003,03/01/2026,16:05:00,16:37:00,00:32:00,Core Bancario,Falla de Red,Transferencias,Redes,Baja,Alta
+INC-2026-0004,04/01/2026,05:39:00,17:53:00,12:14:00,Agencias,Error de Aplicacion,Prestamos,Middleware,Media,Media
+INC-2026-0005,05/01/2026,19:01:00,20:37:00,01:36:00,POS,Falla de Infraestructura,Pagos,Almacenamiento,Media,Media
+INC-2026-0006,07/01/2026,10:30:00,11:37:00,01:07:00,APP Movil,Falla de Red,Transferencias,Redes,Media,Media
+INC-2026-0007,07/01/2026,15:57:00,17:06:00,01:09:00,ATM,Error de Aplicacion,Consulta de Saldos,Middleware,Baja,Media
+INC-2026-0008,07/01/2026,18:09:00,01:39:00,07:30:00,ATM,Mantenimiento no planificado,Retiro de Efectivo,Almacenamiento,Alta,Extrema
+INC-2026-0009,08/01/2026,11:18:00,12:14:00,00:56:00,APP Movil,Error de Aplicacion,Pagos,Middleware,Baja,Baja
+INC-2026-0010,09/01/2026,01:06:00,03:50:00,02:44:00,APP Movil,Error de Aplicacion,Consulta de Saldos,Servidores,Media,Alta
+INC-2026-0011,10/01/2026,17:21:00,18:12:00,00:51:00,Agentes,Mantenimiento no planificado,Consulta de Saldos,Base de Datos,Media,Alta
+INC-2026-0012,10/01/2026,18:56:00,21:32:00,02:36:00,Agencias,Error de Aplicacion,Prestamos,Middleware,Media,Extrema
+INC-2026-0013,11/01/2026,14:39:00,16:42:00,02:03:00,APP Movil,Falla de Red,Pagos,Redes,Baja,Baja
+INC-2026-0014,11/01/2026,23:20:00,03:45:00,04:25:00,Agentes,Mantenimiento no planificado,Retiro de Efectivo,Base de Datos,Baja,Baja
+INC-2026-0015,12/01/2026,11:00:00,12:33:00,01:33:00,Core Bancario,Mantenimiento no planificado,Retiro de Efectivo,Redes,Baja,Media
+INC-2026-0016,12/01/2026,15:43:00,19:08:00,03:25:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Baja,Baja
+INC-2026-0017,12/01/2026,15:57:00,02:42:00,10:45:00,ATM,Ciberataque,Retiro de Efectivo,Redes,Alta,Alta
+INC-2026-0018,13/01/2026,08:37:00,09:20:00,00:43:00,ATM,Falla de Red,Consulta de Saldos,Redes,Baja,Baja
+INC-2026-0019,13/01/2026,08:58:00,13:29:00,04:31:00,ATM,Falla de Red,Consulta de Saldos,Redes,Alta,Extrema
+INC-2026-0020,13/01/2026,16:02:00,16:46:00,00:44:00,Agentes,Mantenimiento no planificado,Consulta de Saldos,Middleware,Media,Media
+INC-2026-0021,13/01/2026,19:38:00,00:24:00,04:46:00,Web Banking,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Alta,Alta
+INC-2026-0022,14/01/2026,16:39:00,17:05:00,00:26:00,POS,Falla de Infraestructura,Pagos,Base de Datos,Baja,Media
+INC-2026-0023,15/01/2026,09:18:00,12:27:00,03:09:00,Agentes,Mantenimiento no planificado,Retiro de Efectivo,Middleware,Alta,Alta
+INC-2026-0024,15/01/2026,16:46:00,17:13:00,00:27:00,Core Bancario,Falla de Infraestructura,Transferencias,Servidores,Alta,Extrema
+INC-2026-0025,15/01/2026,19:56:00,20:22:00,00:26:00,Agencias,Falla de Infraestructura,Transferencias,Almacenamiento,Baja,Baja
+INC-2026-0026,16/01/2026,13:07:00,14:36:00,01:29:00,Agentes,Error de Aplicacion,Consulta de Saldos,Servidores,Media,Media
+INC-2026-0027,17/01/2026,00:39:00,05:58:00,05:19:00,Agentes,Mantenimiento no planificado,Pagos,Redes,Alta,Extrema
+INC-2026-0028,17/01/2026,09:42:00,14:10:00,04:28:00,POS,Mantenimiento no planificado,Pagos,Servidores,Media,Media
+INC-2026-0029,17/01/2026,16:26:00,16:59:00,00:33:00,Web Banking,Mantenimiento no planificado,Consulta de Saldos,Servidores,Baja,Media
+INC-2026-0030,23/01/2026,16:35:00,23:08:00,06:33:00,Web Banking,Ciberataque,Transferencias,Seguridad,Media,Media
+INC-2026-0031,23/01/2026,17:13:00,20:36:00,03:23:00,Core Bancario,Falla de Infraestructura,Pagos,Servidores,Alta,Alta
+INC-2026-0032,24/01/2026,08:38:00,13:24:00,04:46:00,POS,Falla de Infraestructura,Pagos,Servidores,Media,Media
+INC-2026-0033,24/01/2026,15:10:00,18:37:00,03:27:00,APP Movil,Ciberataque,Apertura de Cuentas,Seguridad,Media,Baja
+INC-2026-0034,26/01/2026,19:28:00,20:31:00,01:03:00,Agencias,Falla de Red,Apertura de Cuentas,Redes,Media,Alta
+INC-2026-0035,27/01/2026,15:48:00,16:56:00,01:08:00,ATM,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Alta,Alta
+INC-2026-0036,29/01/2026,14:13:00,17:17:00,03:04:00,ATM,Falla de Infraestructura,Retiro de Efectivo,Servidores,Alta,Extrema
+INC-2026-0037,02/02/2026,10:09:00,11:11:00,01:02:00,Core Bancario,Error de Aplicacion,Prestamos,Servidores,Media,Media
+INC-2026-0038,03/02/2026,09:57:00,15:29:00,05:32:00,POS,Mantenimiento no planificado,Pagos,Base de Datos,Media,Media
+INC-2026-0039,04/02/2026,17:49:00,19:44:00,01:55:00,APP Movil,Falla de Red,Apertura de Cuentas,Redes,Media,Media
+INC-2026-0040,05/02/2026,08:26:00,10:11:00,01:45:00,Agencias,Error de Aplicacion,Pagos,Servidores,Baja,Media
+INC-2026-0041,05/02/2026,14:36:00,02:51:00,12:15:00,POS,Falla de Infraestructura,Pagos,Servidores,Alta,Media
+INC-2026-0042,06/02/2026,00:10:00,03:19:00,03:09:00,Core Bancario,Falla de Red,Prestamos,Redes,Alta,Extrema
+INC-2026-0043,06/02/2026,15:28:00,19:54:00,04:26:00,Core Bancario,Mantenimiento no planificado,Retiro de Efectivo,Redes,Alta,Extrema
+INC-2026-0044,06/02/2026,20:08:00,21:22:00,01:14:00,APP Movil,Ciberataque,Pagos,Redes,Baja,Baja
+INC-2026-0045,08/02/2026,08:22:00,20:43:00,12:21:00,Web Banking,Ciberataque,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0046,08/02/2026,11:05:00,12:19:00,01:14:00,Agencias,Ciberataque,Prestamos,Seguridad,Baja,Baja
+INC-2026-0047,08/02/2026,13:10:00,14:33:00,01:23:00,POS,Ciberataque,Pagos,Servidores,Media,Media
+INC-2026-0048,10/02/2026,16:19:00,17:54:00,01:35:00,Web Banking,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0049,11/02/2026,14:36:00,15:42:00,01:06:00,Core Bancario,Falla de Infraestructura,Apertura de Cuentas,Servidores,Media,Alta
+INC-2026-0050,11/02/2026,21:00:00,23:05:00,02:05:00,Core Bancario,Falla de Infraestructura,Retiro de Efectivo,Servidores,Alta,Alta
+INC-2026-0051,12/02/2026,08:32:00,09:08:00,00:36:00,POS,Falla de Red,Pagos,Redes,Baja,Baja
+INC-2026-0052,13/02/2026,05:33:00,10:01:00,04:28:00,ATM,Falla de Red,Consulta de Saldos,Redes,Baja,Media
+INC-2026-0053,13/02/2026,12:54:00,15:08:00,02:14:00,Agencias,Ciberataque,Transferencias,Redes,Alta,Extrema
+INC-2026-0054,13/02/2026,16:45:00,18:29:00,01:44:00,ATM,Error de Aplicacion,Retiro de Efectivo,Servidores,Alta,Media
+INC-2026-0055,14/02/2026,06:11:00,07:02:00,00:51:00,Agentes,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Media,Baja
+INC-2026-0056,14/02/2026,09:50:00,11:02:00,01:12:00,Core Bancario,Falla de Red,Pagos,Redes,Media,Alta
+INC-2026-0057,14/02/2026,15:27:00,18:05:00,02:38:00,Web Banking,Falla de Infraestructura,Prestamos,Almacenamiento,Media,Alta
+INC-2026-0058,15/02/2026,07:48:00,09:07:00,01:19:00,Agencias,Mantenimiento no planificado,Apertura de Cuentas,Servidores,Baja,Media
+INC-2026-0059,15/02/2026,11:48:00,13:32:00,01:44:00,Core Bancario,Falla de Red,Prestamos,Redes,Alta,Extrema
+INC-2026-0060,16/02/2026,15:36:00,16:06:00,00:30:00,ATM,Mantenimiento no planificado,Retiro de Efectivo,Almacenamiento,Baja,Baja
+INC-2026-0061,16/02/2026,22:59:00,00:26:00,01:27:00,ATM,Ciberataque,Consulta de Saldos,Servidores,Media,Alta
+INC-2026-0062,17/02/2026,08:40:00,10:16:00,01:36:00,ATM,Error de Aplicacion,Consulta de Saldos,Middleware,Alta,Alta
+INC-2026-0063,17/02/2026,13:33:00,16:05:00,02:32:00,Agentes,Error de Aplicacion,Consulta de Saldos,Base de Datos,Media,Media
+INC-2026-0064,19/02/2026,07:51:00,12:35:00,04:44:00,POS,Error de Aplicacion,Pagos,Base de Datos,Alta,Media
+INC-2026-0065,19/02/2026,10:46:00,16:40:00,05:54:00,Web Banking,Falla de Red,Consulta de Saldos,Redes,Alta,Media
+INC-2026-0066,19/02/2026,11:52:00,16:17:00,04:25:00,Agencias,Ciberataque,Transferencias,Servidores,Alta,Extrema
+INC-2026-0067,19/02/2026,16:19:00,20:37:00,04:18:00,POS,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0068,19/02/2026,18:49:00,19:27:00,00:38:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Baja,Baja
+INC-2026-0069,19/02/2026,21:06:00,23:13:00,02:07:00,APP Movil,Falla de Red,Apertura de Cuentas,Redes,Media,Alta
+INC-2026-0070,19/02/2026,22:47:00,23:22:00,00:35:00,Agentes,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Media,Alta
+INC-2026-0071,20/02/2026,10:24:00,13:19:00,02:55:00,Web Banking,Falla de Red,Prestamos,Redes,Media,Baja
+INC-2026-0072,22/02/2026,09:09:00,09:28:00,00:19:00,APP Movil,Mantenimiento no planificado,Consulta de Saldos,Almacenamiento,Baja,Baja
+INC-2026-0073,22/02/2026,11:04:00,12:19:00,01:15:00,APP Movil,Ciberataque,Apertura de Cuentas,Servidores,Media,Alta
+INC-2026-0074,23/02/2026,19:22:00,20:47:00,01:25:00,Agentes,Falla de Infraestructura,Retiro de Efectivo,Servidores,Media,Media
+INC-2026-0075,24/02/2026,08:49:00,11:23:00,02:34:00,Core Bancario,Ciberataque,Consulta de Saldos,Redes,Media,Media
+INC-2026-0076,25/02/2026,08:52:00,15:53:00,07:01:00,ATM,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0077,25/02/2026,16:02:00,17:28:00,01:26:00,APP Movil,Error de Aplicacion,Apertura de Cuentas,Servidores,Baja,Baja
+INC-2026-0078,26/02/2026,07:15:00,09:38:00,02:23:00,Web Banking,Error de Aplicacion,Pagos,Base de Datos,Alta,Media
+INC-2026-0079,26/02/2026,11:27:00,12:38:00,01:11:00,POS,Falla de Infraestructura,Pagos,Servidores,Media,Media
+INC-2026-0080,27/02/2026,08:24:00,08:57:00,00:33:00,Web Banking,Falla de Red,Consulta de Saldos,Redes,Baja,Baja
+INC-2026-0081,01/03/2026,11:44:00,12:03:00,00:19:00,Web Banking,Falla de Red,Pagos,Redes,Baja,Media
+INC-2026-0082,01/03/2026,17:01:00,17:36:00,00:35:00,Agencias,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Baja,Media
+INC-2026-0083,03/03/2026,16:09:00,17:55:00,01:46:00,POS,Error de Aplicacion,Pagos,Base de Datos,Media,Media
+INC-2026-0084,04/03/2026,13:37:00,14:34:00,00:57:00,Agentes,Ciberataque,Pagos,Servidores,Media,Media
+INC-2026-0085,04/03/2026,20:28:00,22:13:00,01:45:00,POS,Error de Aplicacion,Pagos,Middleware,Media,Media
+INC-2026-0086,05/03/2026,13:56:00,16:41:00,02:45:00,ATM,Error de Aplicacion,Retiro de Efectivo,Middleware,Alta,Alta
+INC-2026-0087,08/03/2026,13:59:00,21:39:00,07:40:00,Agentes,Falla de Infraestructura,Retiro de Efectivo,Almacenamiento,Media,Alta
+INC-2026-0088,08/03/2026,15:32:00,00:34:00,09:02:00,POS,Falla de Red,Pagos,Redes,Alta,Alta
+INC-2026-0089,09/03/2026,11:55:00,12:35:00,00:40:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Media,Media
+INC-2026-0090,09/03/2026,16:02:00,18:42:00,02:40:00,Agentes,Falla de Red,Transferencias,Redes,Media,Alta
+INC-2026-0091,10/03/2026,18:44:00,21:10:00,02:26:00,APP Movil,Falla de Red,Consulta de Saldos,Redes,Baja,Media
+INC-2026-0092,11/03/2026,07:55:00,10:47:00,02:52:00,POS,Ciberataque,Pagos,Seguridad,Media,Media
+INC-2026-0093,11/03/2026,12:23:00,16:07:00,03:44:00,APP Movil,Falla de Infraestructura,Transferencias,Almacenamiento,Media,Media
+INC-2026-0094,12/03/2026,09:34:00,10:49:00,01:15:00,Agencias,Error de Aplicacion,Pagos,Servidores,Media,Alta
+INC-2026-0095,12/03/2026,17:54:00,19:00:00,01:06:00,ATM,Error de Aplicacion,Consulta de Saldos,Middleware,Baja,Media
+INC-2026-0096,13/03/2026,09:58:00,11:21:00,01:23:00,Agencias,Falla de Infraestructura,Retiro de Efectivo,Base de Datos,Media,Media
+INC-2026-0097,13/03/2026,15:48:00,16:33:00,00:45:00,POS,Falla de Infraestructura,Pagos,Almacenamiento,Baja,Media
+INC-2026-0098,14/03/2026,09:43:00,11:51:00,02:08:00,POS,Mantenimiento no planificado,Pagos,Redes,Media,Media
+INC-2026-0099,15/03/2026,13:58:00,14:30:00,00:32:00,ATM,Falla de Infraestructura,Retiro de Efectivo,Servidores,Baja,Media
+INC-2026-0100,16/03/2026,03:20:00,05:14:00,01:54:00,POS,Falla de Infraestructura,Pagos,Almacenamiento,Media,Media
+INC-2026-0101,17/03/2026,10:47:00,18:50:00,08:03:00,Web Banking,Falla de Red,Prestamos,Redes,Alta,Alta
+INC-2026-0102,17/03/2026,19:54:00,21:47:00,01:53:00,POS,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0103,18/03/2026,18:02:00,18:34:00,00:32:00,APP Movil,Falla de Infraestructura,Pagos,Servidores,Baja,Media
+INC-2026-0104,20/03/2026,20:28:00,23:51:00,03:23:00,Core Bancario,Falla de Infraestructura,Retiro de Efectivo,Base de Datos,Media,Media
+INC-2026-0105,20/03/2026,20:55:00,01:15:00,04:20:00,Agencias,Error de Aplicacion,Prestamos,Base de Datos,Alta,Alta
+INC-2026-0106,21/03/2026,13:26:00,14:29:00,01:03:00,ATM,Falla de Infraestructura,Consulta de Saldos,Servidores,Alta,Media
+INC-2026-0107,22/03/2026,16:57:00,17:36:00,00:39:00,POS,Falla de Infraestructura,Pagos,Servidores,Baja,Media
+INC-2026-0108,22/03/2026,18:08:00,20:30:00,02:22:00,Agencias,Error de Aplicacion,Transferencias,Servidores,Media,Alta
+INC-2026-0109,22/03/2026,19:34:00,23:35:00,04:01:00,Web Banking,Mantenimiento no planificado,Prestamos,Redes,Alta,Media
+INC-2026-0110,23/03/2026,08:28:00,08:41:00,00:13:00,Agencias,Error de Aplicacion,Transferencias,Servidores,Baja,Baja
+INC-2026-0111,24/03/2026,20:38:00,02:40:00,06:02:00,APP Movil,Ciberataque,Apertura de Cuentas,Servidores,Alta,Media
+INC-2026-0112,25/03/2026,18:05:00,21:00:00,02:55:00,Core Bancario,Error de Aplicacion,Retiro de Efectivo,Middleware,Alta,Baja
+INC-2026-0113,26/03/2026,13:56:00,14:28:00,00:32:00,APP Movil,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Alta,Alta
+INC-2026-0114,26/03/2026,15:52:00,16:31:00,00:39:00,Core Bancario,Falla de Red,Apertura de Cuentas,Redes,Media,Media
+INC-2026-0115,28/03/2026,06:48:00,07:30:00,00:42:00,ATM,Mantenimiento no planificado,Consulta de Saldos,Redes,Baja,Baja
+INC-2026-0116,28/03/2026,11:40:00,13:45:00,02:05:00,Core Bancario,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Baja,Baja
+INC-2026-0117,29/03/2026,01:13:00,02:56:00,01:43:00,Web Banking,Mantenimiento no planificado,Consulta de Saldos,Base de Datos,Media,Baja
+INC-2026-0118,29/03/2026,17:37:00,20:48:00,03:11:00,POS,Falla de Red,Pagos,Redes,Media,Alta
+INC-2026-0119,30/03/2026,20:25:00,21:03:00,00:38:00,ATM,Ciberataque,Retiro de Efectivo,Redes,Media,Media
+INC-2026-0120,31/03/2026,06:56:00,08:28:00,01:32:00,Agencias,Mantenimiento no planificado,Prestamos,Base de Datos,Baja,Media
+INC-2026-0121,31/03/2026,13:56:00,15:40:00,01:44:00,POS,Error de Aplicacion,Pagos,Middleware,Media,Alta
+INC-2026-0122,31/03/2026,22:30:00,22:52:00,00:22:00,POS,Error de Aplicacion,Pagos,Base de Datos,Media,Baja
+INC-2026-0123,01/04/2026,19:10:00,21:13:00,02:03:00,APP Movil,Falla de Red,Apertura de Cuentas,Redes,Media,Media
+INC-2026-0124,02/04/2026,13:24:00,14:25:00,01:01:00,Agencias,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Media,Alta
+INC-2026-0125,02/04/2026,17:03:00,18:23:00,01:20:00,ATM,Falla de Infraestructura,Retiro de Efectivo,Servidores,Baja,Baja
+INC-2026-0126,03/04/2026,04:06:00,05:06:00,01:00:00,Agencias,Falla de Infraestructura,Transferencias,Base de Datos,Media,Alta
+INC-2026-0127,04/04/2026,10:18:00,11:16:00,00:58:00,POS,Falla de Infraestructura,Pagos,Servidores,Alta,Extrema
+INC-2026-0128,05/04/2026,11:43:00,14:21:00,02:38:00,ATM,Ciberataque,Retiro de Efectivo,Redes,Alta,Extrema
+INC-2026-0129,05/04/2026,17:10:00,18:12:00,01:02:00,Agencias,Error de Aplicacion,Transferencias,Servidores,Baja,Media
+INC-2026-0130,05/04/2026,22:48:00,03:43:00,04:55:00,Web Banking,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0131,07/04/2026,08:36:00,09:20:00,00:44:00,Agencias,Falla de Red,Pagos,Redes,Media,Baja
+INC-2026-0132,07/04/2026,08:41:00,10:00:00,01:19:00,Agentes,Mantenimiento no planificado,Pagos,Servidores,Media,Media
+INC-2026-0133,07/04/2026,10:01:00,11:49:00,01:48:00,Agentes,Falla de Infraestructura,Transferencias,Almacenamiento,Media,Media
+INC-2026-0134,07/04/2026,17:37:00,18:10:00,00:33:00,ATM,Error de Aplicacion,Consulta de Saldos,Base de Datos,Media,Baja
+INC-2026-0135,07/04/2026,20:06:00,01:22:00,05:16:00,APP Movil,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0136,08/04/2026,18:53:00,23:14:00,04:21:00,Agencias,Falla de Infraestructura,Prestamos,Base de Datos,Media,Alta
+INC-2026-0137,09/04/2026,03:59:00,06:51:00,02:52:00,Core Bancario,Mantenimiento no planificado,Prestamos,Almacenamiento,Alta,Alta
+INC-2026-0138,09/04/2026,07:37:00,13:53:00,06:16:00,POS,Error de Aplicacion,Pagos,Middleware,Alta,Media
+INC-2026-0139,09/04/2026,10:55:00,11:38:00,00:43:00,APP Movil,Error de Aplicacion,Transferencias,Servidores,Media,Baja
+INC-2026-0140,09/04/2026,17:17:00,18:44:00,01:27:00,Core Bancario,Falla de Red,Consulta de Saldos,Redes,Baja,Media
+INC-2026-0141,10/04/2026,19:48:00,23:23:00,03:35:00,POS,Error de Aplicacion,Pagos,Base de Datos,Alta,Media
+INC-2026-0142,11/04/2026,21:46:00,10:00:00,12:14:00,Core Bancario,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Alta,Media
+INC-2026-0143,13/04/2026,19:25:00,21:24:00,01:59:00,Agentes,Falla de Red,Transferencias,Redes,Media,Media
+INC-2026-0144,14/04/2026,17:08:00,20:15:00,03:07:00,POS,Falla de Red,Pagos,Redes,Alta,Extrema
+INC-2026-0145,14/04/2026,18:08:00,18:34:00,00:26:00,Agentes,Falla de Red,Consulta de Saldos,Redes,Baja,Baja
+INC-2026-0146,14/04/2026,21:33:00,22:04:00,00:31:00,APP Movil,Falla de Infraestructura,Consulta de Saldos,Almacenamiento,Media,Media
+INC-2026-0147,14/04/2026,21:50:00,23:06:00,01:16:00,ATM,Falla de Infraestructura,Retiro de Efectivo,Servidores,Media,Alta
+INC-2026-0148,15/04/2026,13:51:00,16:34:00,02:43:00,Web Banking,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Alta,Alta
+INC-2026-0149,17/04/2026,09:54:00,10:17:00,00:23:00,APP Movil,Mantenimiento no planificado,Consulta de Saldos,Servidores,Baja,Baja
+INC-2026-0150,17/04/2026,15:30:00,16:23:00,00:53:00,Agentes,Error de Aplicacion,Consulta de Saldos,Base de Datos,Media,Baja
+INC-2026-0151,18/04/2026,09:01:00,09:51:00,00:50:00,Agentes,Falla de Infraestructura,Consulta de Saldos,Servidores,Media,Alta
+INC-2026-0152,19/04/2026,16:15:00,16:59:00,00:44:00,Web Banking,Error de Aplicacion,Transferencias,Servidores,Baja,Baja
+INC-2026-0153,21/04/2026,05:14:00,06:41:00,01:27:00,Agentes,Mantenimiento no planificado,Retiro de Efectivo,Almacenamiento,Media,Media
+INC-2026-0154,21/04/2026,11:56:00,14:32:00,02:36:00,Agencias,Error de Aplicacion,Pagos,Servidores,Media,Extrema
+INC-2026-0155,21/04/2026,19:07:00,19:39:00,00:32:00,Core Bancario,Error de Aplicacion,Pagos,Middleware,Baja,Media
+INC-2026-0156,23/04/2026,09:55:00,12:44:00,02:49:00,ATM,Falla de Infraestructura,Consulta de Saldos,Almacenamiento,Media,Media
+INC-2026-0157,25/04/2026,16:35:00,18:31:00,01:56:00,POS,Falla de Red,Pagos,Redes,Media,Baja
+INC-2026-0158,26/04/2026,03:46:00,05:26:00,01:40:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Alta,Extrema
+INC-2026-0159,26/04/2026,09:13:00,10:32:00,01:19:00,Web Banking,Error de Aplicacion,Pagos,Base de Datos,Media,Alta
+INC-2026-0160,26/04/2026,16:03:00,20:36:00,04:33:00,Core Bancario,Falla de Infraestructura,Prestamos,Almacenamiento,Alta,Alta
+INC-2026-0161,27/04/2026,21:09:00,23:48:00,02:39:00,APP Movil,Falla de Infraestructura,Apertura de Cuentas,Almacenamiento,Baja,Media
+INC-2026-0162,28/04/2026,13:02:00,20:14:00,07:12:00,Web Banking,Falla de Red,Transferencias,Redes,Media,Media
+INC-2026-0163,29/04/2026,09:17:00,10:06:00,00:49:00,ATM,Error de Aplicacion,Consulta de Saldos,Base de Datos,Alta,Alta
+INC-2026-0164,29/04/2026,14:22:00,16:49:00,02:27:00,APP Movil,Falla de Infraestructura,Transferencias,Servidores,Alta,Alta
+INC-2026-0165,30/04/2026,17:09:00,18:01:00,00:52:00,Web Banking,Falla de Infraestructura,Transferencias,Base de Datos,Baja,Baja
+INC-2026-0166,30/04/2026,20:34:00,23:55:00,03:21:00,Agentes,Mantenimiento no planificado,Consulta de Saldos,Middleware,Baja,Baja
+INC-2026-0167,01/05/2026,10:24:00,15:52:00,05:28:00,Core Bancario,Mantenimiento no planificado,Consulta de Saldos,Base de Datos,Alta,Baja
+INC-2026-0168,02/05/2026,09:59:00,13:10:00,03:11:00,Web Banking,Error de Aplicacion,Pagos,Servidores,Alta,Media
+INC-2026-0169,02/05/2026,17:32:00,22:02:00,04:30:00,APP Movil,Falla de Red,Consulta de Saldos,Redes,Alta,Extrema
+INC-2026-0170,05/05/2026,12:50:00,14:35:00,01:45:00,Agentes,Falla de Red,Pagos,Redes,Alta,Alta
+INC-2026-0171,07/05/2026,07:09:00,14:56:00,07:47:00,Web Banking,Ciberataque,Transferencias,Seguridad,Alta,Extrema
+INC-2026-0172,07/05/2026,13:50:00,20:51:00,07:01:00,APP Movil,Ciberataque,Transferencias,Redes,Alta,Media
+INC-2026-0173,08/05/2026,06:19:00,06:46:00,00:27:00,Web Banking,Error de Aplicacion,Consulta de Saldos,Servidores,Baja,Baja
+INC-2026-0174,10/05/2026,08:38:00,09:35:00,00:57:00,ATM,Error de Aplicacion,Retiro de Efectivo,Servidores,Baja,Baja
+INC-2026-0175,10/05/2026,09:08:00,10:52:00,01:44:00,Web Banking,Falla de Infraestructura,Pagos,Servidores,Media,Media
+INC-2026-0176,10/05/2026,22:56:00,23:20:00,00:24:00,Agencias,Falla de Red,Transferencias,Redes,Baja,Media
+INC-2026-0177,11/05/2026,12:14:00,13:33:00,01:19:00,POS,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0178,11/05/2026,17:10:00,19:40:00,02:30:00,Agentes,Error de Aplicacion,Pagos,Middleware,Media,Extrema
+INC-2026-0179,13/05/2026,02:45:00,03:28:00,00:43:00,Agencias,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Baja,Alta
+INC-2026-0180,13/05/2026,10:37:00,11:42:00,01:05:00,Agentes,Error de Aplicacion,Transferencias,Servidores,Alta,Media
+INC-2026-0181,14/05/2026,10:13:00,11:55:00,01:42:00,Web Banking,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0182,14/05/2026,19:04:00,01:58:00,06:54:00,POS,Error de Aplicacion,Pagos,Servidores,Media,Alta
+INC-2026-0183,15/05/2026,00:14:00,04:35:00,04:21:00,Agencias,Error de Aplicacion,Apertura de Cuentas,Servidores,Alta,Media
+INC-2026-0184,15/05/2026,15:13:00,15:33:00,00:20:00,Agencias,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Media,Media
+INC-2026-0185,15/05/2026,21:29:00,01:15:00,03:46:00,Core Bancario,Falla de Red,Prestamos,Redes,Media,Alta
+INC-2026-0186,16/05/2026,18:55:00,19:46:00,00:51:00,ATM,Falla de Infraestructura,Consulta de Saldos,Almacenamiento,Baja,Media
+INC-2026-0187,16/05/2026,21:36:00,01:22:00,03:46:00,APP Movil,Error de Aplicacion,Pagos,Base de Datos,Alta,Extrema
+INC-2026-0188,17/05/2026,18:25:00,20:21:00,01:56:00,Web Banking,Ciberataque,Prestamos,Servidores,Media,Alta
+INC-2026-0189,18/05/2026,08:22:00,17:27:00,09:05:00,Core Bancario,Ciberataque,Transferencias,Redes,Alta,Alta
+INC-2026-0190,18/05/2026,15:35:00,16:37:00,01:02:00,Agencias,Mantenimiento no planificado,Transferencias,Almacenamiento,Baja,Baja
+INC-2026-0191,19/05/2026,08:53:00,09:51:00,00:58:00,ATM,Ciberataque,Consulta de Saldos,Redes,Media,Alta
+INC-2026-0192,19/05/2026,17:52:00,18:36:00,00:44:00,POS,Falla de Infraestructura,Pagos,Almacenamiento,Baja,Media
+INC-2026-0193,21/05/2026,07:35:00,10:07:00,02:32:00,APP Movil,Falla de Infraestructura,Apertura de Cuentas,Servidores,Alta,Alta
+INC-2026-0194,21/05/2026,11:04:00,12:15:00,01:11:00,APP Movil,Falla de Red,Transferencias,Redes,Media,Baja
+INC-2026-0195,21/05/2026,15:23:00,19:21:00,03:58:00,Core Bancario,Error de Aplicacion,Retiro de Efectivo,Middleware,Media,Media
+INC-2026-0196,21/05/2026,17:14:00,18:41:00,01:27:00,Agentes,Falla de Red,Transferencias,Redes,Media,Media
+INC-2026-0197,22/05/2026,07:55:00,09:40:00,01:45:00,Core Bancario,Falla de Red,Apertura de Cuentas,Redes,Media,Media
+INC-2026-0198,22/05/2026,17:54:00,21:35:00,03:41:00,POS,Error de Aplicacion,Pagos,Base de Datos,Alta,Alta
+INC-2026-0199,23/05/2026,13:31:00,16:11:00,02:40:00,Core Bancario,Falla de Red,Apertura de Cuentas,Redes,Alta,Extrema
+INC-2026-0200,24/05/2026,07:10:00,09:31:00,02:21:00,POS,Falla de Red,Pagos,Redes,Baja,Media
+INC-2026-0201,24/05/2026,19:36:00,20:50:00,01:14:00,POS,Error de Aplicacion,Pagos,Base de Datos,Alta,Extrema
+INC-2026-0202,25/05/2026,15:57:00,07:20:00,15:23:00,Agentes,Mantenimiento no planificado,Retiro de Efectivo,Base de Datos,Alta,Extrema
+INC-2026-0203,26/05/2026,10:30:00,12:27:00,01:57:00,APP Movil,Falla de Infraestructura,Pagos,Almacenamiento,Alta,Alta
+INC-2026-0204,26/05/2026,14:20:00,18:33:00,04:13:00,Agentes,Mantenimiento no planificado,Consulta de Saldos,Base de Datos,Alta,Media
+INC-2026-0205,27/05/2026,11:39:00,12:29:00,00:50:00,Web Banking,Falla de Red,Transferencias,Redes,Media,Media
+INC-2026-0206,28/05/2026,11:24:00,13:51:00,02:27:00,Web Banking,Mantenimiento no planificado,Transferencias,Servidores,Media,Alta
+INC-2026-0207,30/05/2026,13:42:00,18:45:00,05:03:00,Web Banking,Mantenimiento no planificado,Prestamos,Servidores,Alta,Extrema
+INC-2026-0208,02/06/2026,16:48:00,17:33:00,00:45:00,Core Bancario,Ciberataque,Transferencias,Seguridad,Baja,Baja
+INC-2026-0209,02/06/2026,20:16:00,03:19:00,07:03:00,Agentes,Falla de Infraestructura,Retiro de Efectivo,Servidores,Media,Baja
+INC-2026-0210,03/06/2026,10:11:00,11:09:00,00:58:00,POS,Ciberataque,Pagos,Redes,Baja,Baja
+INC-2026-0211,03/06/2026,14:38:00,20:18:00,05:40:00,Core Bancario,Falla de Infraestructura,Pagos,Base de Datos,Alta,Alta
+INC-2026-0212,03/06/2026,15:11:00,16:13:00,01:02:00,Agentes,Error de Aplicacion,Consulta de Saldos,Base de Datos,Media,Media
+INC-2026-0213,03/06/2026,20:07:00,20:41:00,00:34:00,POS,Falla de Red,Pagos,Redes,Baja,Baja
+INC-2026-0214,04/06/2026,12:29:00,14:04:00,01:35:00,Web Banking,Falla de Infraestructura,Consulta de Saldos,Servidores,Media,Alta
+INC-2026-0215,06/06/2026,10:08:00,11:37:00,01:29:00,ATM,Mantenimiento no planificado,Retiro de Efectivo,Redes,Baja,Baja
+INC-2026-0216,06/06/2026,15:51:00,16:18:00,00:27:00,APP Movil,Falla de Infraestructura,Apertura de Cuentas,Servidores,Baja,Baja
+INC-2026-0217,08/06/2026,16:05:00,17:40:00,01:35:00,Web Banking,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0218,08/06/2026,17:29:00,18:46:00,01:17:00,Core Bancario,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Alta,Extrema
+INC-2026-0219,09/06/2026,16:40:00,21:09:00,04:29:00,Web Banking,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0220,10/06/2026,06:24:00,09:51:00,03:27:00,APP Movil,Falla de Infraestructura,Transferencias,Almacenamiento,Media,Alta
+INC-2026-0221,10/06/2026,09:46:00,11:40:00,01:54:00,Web Banking,Ciberataque,Prestamos,Servidores,Alta,Media
+INC-2026-0222,12/06/2026,08:17:00,08:29:00,00:12:00,Agencias,Falla de Infraestructura,Apertura de Cuentas,Servidores,Baja,Media
+INC-2026-0223,12/06/2026,14:20:00,15:20:00,01:00:00,APP Movil,Error de Aplicacion,Transferencias,Base de Datos,Media,Baja
+INC-2026-0224,12/06/2026,15:48:00,17:07:00,01:19:00,Core Bancario,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Baja,Media
+INC-2026-0225,13/06/2026,07:03:00,11:32:00,04:29:00,APP Movil,Mantenimiento no planificado,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0226,13/06/2026,13:28:00,00:14:00,10:46:00,Web Banking,Ciberataque,Consulta de Saldos,Seguridad,Alta,Extrema
+INC-2026-0227,14/06/2026,11:16:00,11:52:00,00:36:00,Agencias,Mantenimiento no planificado,Pagos,Redes,Baja,Media
+INC-2026-0228,14/06/2026,17:40:00,12:43:00,19:03:00,Agencias,Ciberataque,Transferencias,Redes,Alta,Alta
+INC-2026-0229,15/06/2026,09:05:00,11:26:00,02:21:00,Web Banking,Error de Aplicacion,Prestamos,Servidores,Media,Alta
+INC-2026-0230,15/06/2026,15:14:00,16:36:00,01:22:00,Core Bancario,Ciberataque,Apertura de Cuentas,Redes,Media,Alta
+INC-2026-0231,16/06/2026,13:24:00,16:38:00,03:14:00,Agentes,Ciberataque,Consulta de Saldos,Servidores,Media,Media
+INC-2026-0232,16/06/2026,14:47:00,15:24:00,00:37:00,Agencias,Ciberataque,Retiro de Efectivo,Redes,Baja,Baja
+INC-2026-0233,19/06/2026,08:29:00,09:39:00,01:10:00,POS,Error de Aplicacion,Pagos,Middleware,Alta,Extrema
+INC-2026-0234,19/06/2026,15:34:00,19:13:00,03:39:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Alta,Alta
+INC-2026-0235,19/06/2026,18:14:00,19:20:00,01:06:00,APP Movil,Mantenimiento no planificado,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0236,20/06/2026,17:27:00,18:09:00,00:42:00,Agentes,Ciberataque,Pagos,Seguridad,Media,Alta
+INC-2026-0237,22/06/2026,07:13:00,08:53:00,01:40:00,Agentes,Falla de Infraestructura,Pagos,Servidores,Baja,Media
+INC-2026-0238,22/06/2026,10:51:00,13:52:00,03:01:00,APP Movil,Ciberataque,Apertura de Cuentas,Servidores,Media,Baja
+INC-2026-0239,22/06/2026,13:17:00,15:43:00,02:26:00,Core Bancario,Ciberataque,Apertura de Cuentas,Servidores,Alta,Alta
+INC-2026-0240,22/06/2026,19:45:00,05:59:00,10:14:00,Agentes,Mantenimiento no planificado,Retiro de Efectivo,Servidores,Alta,Extrema
+INC-2026-0241,23/06/2026,14:26:00,23:46:00,09:20:00,APP Movil,Error de Aplicacion,Consulta de Saldos,Servidores,Alta,Extrema
+INC-2026-0242,23/06/2026,18:29:00,20:45:00,02:16:00,ATM,Falla de Infraestructura,Consulta de Saldos,Servidores,Alta,Extrema
+INC-2026-0243,25/06/2026,10:35:00,11:24:00,00:49:00,Web Banking,Error de Aplicacion,Consulta de Saldos,Base de Datos,Baja,Baja
+INC-2026-0244,27/06/2026,16:45:00,17:35:00,00:50:00,Agencias,Error de Aplicacion,Prestamos,Servidores,Media,Extrema
+INC-2026-0245,27/06/2026,22:32:00,06:49:00,08:17:00,Core Bancario,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0246,29/06/2026,17:11:00,21:59:00,04:48:00,Core Bancario,Mantenimiento no planificado,Transferencias,Servidores,Media,Media
+INC-2026-0247,01/07/2026,10:34:00,11:02:00,00:28:00,POS,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0248,01/07/2026,16:11:00,22:47:00,06:36:00,Web Banking,Error de Aplicacion,Transferencias,Servidores,Media,Media
+INC-2026-0249,02/07/2026,13:28:00,16:49:00,03:21:00,Agencias,Mantenimiento no planificado,Transferencias,Servidores,Baja,Media
+INC-2026-0250,02/07/2026,13:54:00,15:04:00,01:10:00,POS,Error de Aplicacion,Pagos,Base de Datos,Baja,Baja
+INC-2026-0251,03/07/2026,10:22:00,17:05:00,06:43:00,APP Movil,Mantenimiento no planificado,Pagos,Almacenamiento,Alta,Alta
+INC-2026-0252,04/07/2026,08:45:00,09:32:00,00:47:00,Agentes,Falla de Red,Retiro de Efectivo,Redes,Baja,Media
+INC-2026-0253,04/07/2026,10:48:00,11:51:00,01:03:00,Agencias,Falla de Red,Pagos,Redes,Alta,Alta
+INC-2026-0254,04/07/2026,12:09:00,13:53:00,01:44:00,Core Bancario,Error de Aplicacion,Pagos,Middleware,Baja,Baja
+INC-2026-0255,04/07/2026,20:03:00,20:18:00,00:15:00,Web Banking,Error de Aplicacion,Pagos,Servidores,Baja,Baja
+INC-2026-0256,05/07/2026,09:04:00,13:13:00,04:09:00,Web Banking,Ciberataque,Pagos,Seguridad,Media,Media
+INC-2026-0257,05/07/2026,09:25:00,16:53:00,07:28:00,APP Movil,Error de Aplicacion,Consulta de Saldos,Middleware,Media,Media
+INC-2026-0258,05/07/2026,15:16:00,20:54:00,05:38:00,Core Bancario,Falla de Infraestructura,Transferencias,Servidores,Alta,Alta
+INC-2026-0259,06/07/2026,12:52:00,13:40:00,00:48:00,Web Banking,Ciberataque,Consulta de Saldos,Seguridad,Media,Media
+INC-2026-0260,06/07/2026,14:40:00,14:51:00,00:11:00,Agencias,Falla de Infraestructura,Pagos,Almacenamiento,Baja,Baja
+INC-2026-0261,06/07/2026,18:15:00,19:00:00,00:45:00,Core Bancario,Error de Aplicacion,Transferencias,Middleware,Baja,Media
+INC-2026-0262,07/07/2026,07:13:00,08:49:00,01:36:00,Agencias,Falla de Red,Transferencias,Redes,Alta,Extrema
+INC-2026-0263,08/07/2026,11:41:00,17:15:00,05:34:00,Core Bancario,Error de Aplicacion,Transferencias,Middleware,Media,Alta
+INC-2026-0264,08/07/2026,15:18:00,16:37:00,01:19:00,Agentes,Falla de Infraestructura,Consulta de Saldos,Almacenamiento,Baja,Media
+INC-2026-0265,09/07/2026,11:50:00,12:42:00,00:52:00,Web Banking,Mantenimiento no planificado,Transferencias,Middleware,Baja,Baja
+INC-2026-0266,10/07/2026,09:06:00,14:04:00,04:58:00,APP Movil,Ciberataque,Transferencias,Redes,Alta,Alta
+INC-2026-0267,10/07/2026,09:35:00,11:41:00,02:06:00,ATM,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Media,Alta
+INC-2026-0268,10/07/2026,10:30:00,11:26:00,00:56:00,Core Bancario,Ciberataque,Pagos,Servidores,Alta,Alta
+INC-2026-0269,10/07/2026,13:21:00,16:36:00,03:15:00,POS,Falla de Infraestructura,Pagos,Almacenamiento,Alta,Alta
+INC-2026-0270,10/07/2026,19:35:00,20:20:00,00:45:00,APP Movil,Falla de Infraestructura,Consulta de Saldos,Servidores,Baja,Media
+INC-2026-0271,12/07/2026,09:41:00,11:46:00,02:05:00,POS,Error de Aplicacion,Pagos,Middleware,Alta,Extrema
+INC-2026-0272,12/07/2026,11:43:00,20:53:00,09:10:00,Core Bancario,Mantenimiento no planificado,Retiro de Efectivo,Base de Datos,Alta,Media
+INC-2026-0273,13/07/2026,13:28:00,14:04:00,00:36:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Media,Alta
+INC-2026-0274,13/07/2026,15:40:00,17:03:00,01:23:00,Agencias,Mantenimiento no planificado,Apertura de Cuentas,Almacenamiento,Baja,Alta
+INC-2026-0275,13/07/2026,18:44:00,09:31:00,14:47:00,APP Movil,Mantenimiento no planificado,Consulta de Saldos,Base de Datos,Alta,Alta
+INC-2026-0276,16/07/2026,13:28:00,16:19:00,02:51:00,ATM,Falla de Red,Consulta de Saldos,Redes,Media,Media
+INC-2026-0277,17/07/2026,10:22:00,00:25:00,14:03:00,Core Bancario,Error de Aplicacion,Apertura de Cuentas,Middleware,Alta,Alta
+INC-2026-0278,18/07/2026,10:43:00,14:29:00,03:46:00,APP Movil,Error de Aplicacion,Apertura de Cuentas,Servidores,Media,Extrema
+INC-2026-0279,19/07/2026,15:06:00,16:14:00,01:08:00,APP Movil,Ciberataque,Pagos,Redes,Baja,Media
+INC-2026-0280,23/07/2026,11:56:00,12:11:00,00:15:00,ATM,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Media,Baja
+INC-2026-0281,23/07/2026,11:58:00,12:47:00,00:49:00,Web Banking,Falla de Red,Consulta de Saldos,Redes,Media,Media
+INC-2026-0282,24/07/2026,09:08:00,14:24:00,05:16:00,Agentes,Error de Aplicacion,Transferencias,Servidores,Alta,Extrema
+INC-2026-0283,24/07/2026,13:05:00,14:34:00,01:29:00,ATM,Ciberataque,Consulta de Saldos,Servidores,Baja,Baja
+INC-2026-0284,24/07/2026,18:27:00,23:54:00,05:27:00,ATM,Ciberataque,Consulta de Saldos,Servidores,Alta,Media
+INC-2026-0285,25/07/2026,08:39:00,10:49:00,02:10:00,Agentes,Error de Aplicacion,Pagos,Servidores,Media,Media
+INC-2026-0286,25/07/2026,13:03:00,15:12:00,02:09:00,ATM,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Alta,Alta
+INC-2026-0287,25/07/2026,17:54:00,20:01:00,02:07:00,POS,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0288,26/07/2026,11:00:00,12:05:00,01:05:00,Web Banking,Falla de Red,Prestamos,Redes,Media,Baja
+INC-2026-0289,26/07/2026,11:41:00,14:27:00,02:46:00,Core Bancario,Error de Aplicacion,Transferencias,Middleware,Alta,Alta
+INC-2026-0290,27/07/2026,12:45:00,13:23:00,00:38:00,POS,Error de Aplicacion,Pagos,Base de Datos,Baja,Baja
+INC-2026-0291,27/07/2026,19:18:00,21:03:00,01:45:00,APP Movil,Ciberataque,Transferencias,Seguridad,Media,Baja
+INC-2026-0292,28/07/2026,18:40:00,20:54:00,02:14:00,Agencias,Falla de Red,Transferencias,Redes,Media,Media
+INC-2026-0293,29/07/2026,07:08:00,07:23:00,00:15:00,ATM,Falla de Infraestructura,Consulta de Saldos,Servidores,Baja,Baja
+INC-2026-0294,30/07/2026,22:24:00,00:50:00,02:26:00,ATM,Ciberataque,Retiro de Efectivo,Redes,Alta,Media
+INC-2026-0295,31/07/2026,09:17:00,10:38:00,01:21:00,Agencias,Error de Aplicacion,Retiro de Efectivo,Servidores,Media,Alta
+INC-2026-0296,01/08/2026,17:50:00,20:30:00,02:40:00,POS,Falla de Infraestructura,Pagos,Almacenamiento,Media,Media
+INC-2026-0297,01/08/2026,18:17:00,19:34:00,01:17:00,POS,Falla de Infraestructura,Pagos,Servidores,Baja,Baja
+INC-2026-0298,02/08/2026,07:32:00,08:21:00,00:49:00,Core Bancario,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Media,Alta
+INC-2026-0299,03/08/2026,15:10:00,15:48:00,00:38:00,Core Bancario,Falla de Infraestructura,Retiro de Efectivo,Almacenamiento,Media,Media
+INC-2026-0300,05/08/2026,04:58:00,10:59:00,06:01:00,APP Movil,Mantenimiento no planificado,Pagos,Base de Datos,Media,Alta
+INC-2026-0301,05/08/2026,09:03:00,10:13:00,01:10:00,Core Bancario,Error de Aplicacion,Consulta de Saldos,Middleware,Baja,Baja
+INC-2026-0302,05/08/2026,17:19:00,19:18:00,01:59:00,Core Bancario,Falla de Red,Prestamos,Redes,Alta,Extrema
+INC-2026-0303,06/08/2026,13:23:00,14:48:00,01:25:00,Web Banking,Falla de Red,Transferencias,Redes,Baja,Media
+INC-2026-0304,07/08/2026,06:41:00,07:20:00,00:39:00,Web Banking,Error de Aplicacion,Consulta de Saldos,Servidores,Media,Media
+INC-2026-0305,07/08/2026,09:36:00,13:50:00,04:14:00,Agencias,Mantenimiento no planificado,Pagos,Middleware,Alta,Alta
+INC-2026-0306,07/08/2026,11:41:00,12:51:00,01:10:00,Web Banking,Error de Aplicacion,Transferencias,Middleware,Baja,Baja
+INC-2026-0307,07/08/2026,20:28:00,22:37:00,02:09:00,Agentes,Ciberataque,Transferencias,Servidores,Media,Media
+INC-2026-0308,08/08/2026,04:05:00,04:47:00,00:42:00,POS,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0309,08/08/2026,07:33:00,08:24:00,00:51:00,APP Movil,Error de Aplicacion,Transferencias,Base de Datos,Alta,Alta
+INC-2026-0310,08/08/2026,09:26:00,11:01:00,01:35:00,ATM,Mantenimiento no planificado,Consulta de Saldos,Middleware,Media,Media
+INC-2026-0311,08/08/2026,11:03:00,11:27:00,00:24:00,ATM,Error de Aplicacion,Consulta de Saldos,Base de Datos,Media,Alta
+INC-2026-0312,10/08/2026,14:20:00,15:37:00,01:17:00,ATM,Falla de Infraestructura,Retiro de Efectivo,Almacenamiento,Media,Media
+INC-2026-0313,12/08/2026,09:47:00,19:23:00,09:36:00,APP Movil,Ciberataque,Apertura de Cuentas,Seguridad,Media,Alta
+INC-2026-0314,13/08/2026,08:22:00,14:15:00,05:53:00,Core Bancario,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Alta,Extrema
+INC-2026-0315,13/08/2026,11:48:00,18:00:00,06:12:00,Agencias,Ciberataque,Prestamos,Servidores,Alta,Extrema
+INC-2026-0316,13/08/2026,11:57:00,14:07:00,02:10:00,Core Bancario,Error de Aplicacion,Consulta de Saldos,Middleware,Alta,Alta
+INC-2026-0317,13/08/2026,13:14:00,13:21:00,00:07:00,ATM,Error de Aplicacion,Retiro de Efectivo,Servidores,Baja,Baja
+INC-2026-0318,13/08/2026,15:29:00,17:12:00,01:43:00,POS,Mantenimiento no planificado,Pagos,Redes,Media,Media
+INC-2026-0319,13/08/2026,21:00:00,22:07:00,01:07:00,Web Banking,Falla de Infraestructura,Transferencias,Servidores,Media,Media
+INC-2026-0320,14/08/2026,08:34:00,10:01:00,01:27:00,Agencias,Mantenimiento no planificado,Transferencias,Servidores,Baja,Baja
+INC-2026-0321,15/08/2026,10:37:00,12:12:00,01:35:00,ATM,Error de Aplicacion,Consulta de Saldos,Base de Datos,Baja,Media
+INC-2026-0322,15/08/2026,15:17:00,15:59:00,00:42:00,ATM,Falla de Infraestructura,Retiro de Efectivo,Base de Datos,Baja,Baja
+INC-2026-0323,17/08/2026,18:11:00,20:01:00,01:50:00,Web Banking,Error de Aplicacion,Consulta de Saldos,Servidores,Alta,Alta
+INC-2026-0324,18/08/2026,08:51:00,10:35:00,01:44:00,APP Movil,Error de Aplicacion,Consulta de Saldos,Base de Datos,Baja,Baja
+INC-2026-0325,18/08/2026,09:14:00,09:55:00,00:41:00,Web Banking,Error de Aplicacion,Prestamos,Base de Datos,Baja,Alta
+INC-2026-0326,18/08/2026,16:15:00,18:30:00,02:15:00,POS,Error de Aplicacion,Pagos,Middleware,Media,Baja
+INC-2026-0327,19/08/2026,17:47:00,23:05:00,05:18:00,POS,Error de Aplicacion,Pagos,Base de Datos,Media,Alta
+INC-2026-0328,20/08/2026,18:47:00,19:42:00,00:55:00,Web Banking,Falla de Red,Transferencias,Redes,Baja,Baja
+INC-2026-0329,21/08/2026,11:44:00,15:03:00,03:19:00,APP Movil,Ciberataque,Apertura de Cuentas,Servidores,Alta,Alta
+INC-2026-0330,21/08/2026,14:05:00,01:30:00,11:25:00,Agencias,Ciberataque,Prestamos,Servidores,Alta,Alta
+INC-2026-0331,21/08/2026,15:46:00,17:55:00,02:09:00,Web Banking,Mantenimiento no planificado,Pagos,Almacenamiento,Baja,Baja
+INC-2026-0332,22/08/2026,06:33:00,06:56:00,00:23:00,Agencias,Error de Aplicacion,Prestamos,Base de Datos,Baja,Baja
+INC-2026-0333,22/08/2026,19:08:00,19:51:00,00:43:00,Agentes,Falla de Infraestructura,Pagos,Base de Datos,Baja,Baja
+INC-2026-0334,24/08/2026,12:11:00,15:39:00,03:28:00,ATM,Error de Aplicacion,Consulta de Saldos,Middleware,Media,Media
+INC-2026-0335,24/08/2026,16:26:00,19:13:00,02:47:00,ATM,Error de Aplicacion,Consulta de Saldos,Base de Datos,Alta,Media
+INC-2026-0336,25/08/2026,15:03:00,15:50:00,00:47:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Baja,Baja
+INC-2026-0337,25/08/2026,15:09:00,16:47:00,01:38:00,Agencias,Mantenimiento no planificado,Transferencias,Middleware,Media,Media
+INC-2026-0338,25/08/2026,15:40:00,16:19:00,00:39:00,APP Movil,Falla de Red,Transferencias,Redes,Baja,Media
+INC-2026-0339,27/08/2026,16:51:00,20:34:00,03:43:00,Web Banking,Ciberataque,Pagos,Redes,Alta,Alta
+INC-2026-0340,28/08/2026,08:27:00,11:21:00,02:54:00,Web Banking,Ciberataque,Pagos,Seguridad,Media,Alta
+INC-2026-0341,28/08/2026,11:05:00,11:46:00,00:41:00,POS,Falla de Infraestructura,Pagos,Base de Datos,Media,Alta
+INC-2026-0342,29/08/2026,20:07:00,21:11:00,01:04:00,Web Banking,Falla de Red,Prestamos,Redes,Media,Media
+INC-2026-0343,30/08/2026,08:07:00,11:46:00,03:39:00,APP Movil,Error de Aplicacion,Transferencias,Middleware,Alta,Extrema
+INC-2026-0344,30/08/2026,09:40:00,11:53:00,02:13:00,Core Bancario,Falla de Infraestructura,Prestamos,Servidores,Alta,Extrema
+INC-2026-0345,30/08/2026,16:02:00,16:44:00,00:42:00,APP Movil,Falla de Infraestructura,Transferencias,Servidores,Alta,Baja
+INC-2026-0346,31/08/2026,09:30:00,10:00:00,00:30:00,Agentes,Falla de Infraestructura,Transferencias,Servidores,Baja,Baja
+INC-2026-0347,31/08/2026,17:53:00,18:31:00,00:38:00,POS,Error de Aplicacion,Pagos,Servidores,Baja,Baja
+INC-2026-0348,02/09/2026,20:25:00,00:28:00,04:03:00,Agencias,Ciberataque,Prestamos,Seguridad,Media,Media
+INC-2026-0349,05/09/2026,09:43:00,11:52:00,02:09:00,ATM,Ciberataque,Consulta de Saldos,Seguridad,Alta,Alta
+INC-2026-0350,05/09/2026,11:51:00,13:35:00,01:44:00,APP Movil,Error de Aplicacion,Pagos,Servidores,Baja,Baja
+INC-2026-0351,05/09/2026,14:00:00,15:24:00,01:24:00,POS,Mantenimiento no planificado,Pagos,Almacenamiento,Baja,Media
+INC-2026-0352,05/09/2026,15:54:00,17:40:00,01:46:00,Agentes,Falla de Infraestructura,Transferencias,Base de Datos,Media,Alta
+INC-2026-0353,06/09/2026,09:50:00,11:05:00,01:15:00,POS,Falla de Infraestructura,Pagos,Base de Datos,Media,Baja
+INC-2026-0354,06/09/2026,11:05:00,12:07:00,01:02:00,POS,Falla de Infraestructura,Pagos,Base de Datos,Baja,Media
+INC-2026-0355,06/09/2026,15:38:00,16:12:00,00:34:00,ATM,Error de Aplicacion,Retiro de Efectivo,Servidores,Baja,Baja
+INC-2026-0356,07/09/2026,14:37:00,15:06:00,00:29:00,APP Movil,Error de Aplicacion,Consulta de Saldos,Middleware,Baja,Baja
+INC-2026-0357,07/09/2026,18:47:00,20:08:00,01:21:00,POS,Falla de Red,Pagos,Redes,Baja,Media
+INC-2026-0358,08/09/2026,10:52:00,12:47:00,01:55:00,Web Banking,Falla de Infraestructura,Prestamos,Almacenamiento,Alta,Alta
+INC-2026-0359,08/09/2026,14:55:00,17:59:00,03:04:00,APP Movil,Falla de Infraestructura,Pagos,Base de Datos,Baja,Baja
+INC-2026-0360,10/09/2026,20:56:00,23:34:00,02:38:00,Agentes,Error de Aplicacion,Retiro de Efectivo,Servidores,Alta,Media
+INC-2026-0361,11/09/2026,05:48:00,14:10:00,08:22:00,Core Bancario,Falla de Infraestructura,Transferencias,Base de Datos,Alta,Alta
+INC-2026-0362,11/09/2026,13:30:00,16:40:00,03:10:00,Agentes,Error de Aplicacion,Transferencias,Middleware,Media,Media
+INC-2026-0363,11/09/2026,14:54:00,18:16:00,03:22:00,ATM,Falla de Red,Consulta de Saldos,Redes,Baja,Baja
+INC-2026-0364,13/09/2026,10:27:00,11:22:00,00:55:00,ATM,Error de Aplicacion,Retiro de Efectivo,Servidores,Media,Baja
+INC-2026-0365,13/09/2026,11:56:00,12:56:00,01:00:00,Agencias,Falla de Red,Pagos,Redes,Alta,Alta
+INC-2026-0366,14/09/2026,08:25:00,12:16:00,03:51:00,Web Banking,Mantenimiento no planificado,Pagos,Redes,Media,Media
+INC-2026-0367,14/09/2026,12:48:00,13:30:00,00:42:00,Web Banking,Mantenimiento no planificado,Consulta de Saldos,Almacenamiento,Baja,Baja
+INC-2026-0368,15/09/2026,07:21:00,08:32:00,01:11:00,Agentes,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Media,Media
+INC-2026-0369,15/09/2026,16:11:00,00:13:00,08:02:00,POS,Falla de Red,Pagos,Redes,Alta,Extrema
+INC-2026-0370,16/09/2026,00:54:00,01:45:00,00:51:00,Agentes,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Media,Media
+INC-2026-0371,16/09/2026,13:17:00,14:24:00,01:07:00,APP Movil,Mantenimiento no planificado,Consulta de Saldos,Middleware,Baja,Baja
+INC-2026-0372,16/09/2026,21:10:00,04:35:00,07:25:00,Web Banking,Mantenimiento no planificado,Pagos,Almacenamiento,Media,Baja
+INC-2026-0373,17/09/2026,15:31:00,18:22:00,02:51:00,APP Movil,Falla de Infraestructura,Transferencias,Almacenamiento,Media,Alta
+INC-2026-0374,18/09/2026,06:12:00,07:19:00,01:07:00,Agencias,Error de Aplicacion,Retiro de Efectivo,Middleware,Media,Media
+INC-2026-0375,18/09/2026,13:08:00,14:17:00,01:09:00,Agentes,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0376,18/09/2026,17:39:00,19:36:00,01:57:00,Agencias,Error de Aplicacion,Pagos,Base de Datos,Media,Media
+INC-2026-0377,18/09/2026,19:45:00,20:40:00,00:55:00,APP Movil,Ciberataque,Apertura de Cuentas,Servidores,Baja,Baja
+INC-2026-0378,20/09/2026,06:10:00,06:49:00,00:39:00,Agencias,Falla de Red,Retiro de Efectivo,Redes,Baja,Media
+INC-2026-0379,20/09/2026,08:45:00,09:00:00,00:15:00,Web Banking,Falla de Red,Prestamos,Redes,Baja,Baja
+INC-2026-0380,20/09/2026,11:34:00,12:20:00,00:46:00,Agentes,Ciberataque,Retiro de Efectivo,Seguridad,Media,Media
+INC-2026-0381,20/09/2026,15:26:00,16:25:00,00:59:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Media,Media
+INC-2026-0382,20/09/2026,17:43:00,19:24:00,01:41:00,Agencias,Falla de Red,Prestamos,Redes,Baja,Media
+INC-2026-0383,20/09/2026,22:04:00,07:46:00,09:42:00,APP Movil,Mantenimiento no planificado,Apertura de Cuentas,Base de Datos,Alta,Alta
+INC-2026-0384,21/09/2026,17:14:00,17:49:00,00:35:00,APP Movil,Error de Aplicacion,Pagos,Base de Datos,Baja,Baja
+INC-2026-0385,21/09/2026,22:10:00,22:30:00,00:20:00,APP Movil,Ciberataque,Apertura de Cuentas,Seguridad,Baja,Baja
+INC-2026-0386,22/09/2026,08:21:00,13:37:00,05:16:00,Agencias,Error de Aplicacion,Apertura de Cuentas,Middleware,Media,Media
+INC-2026-0387,22/09/2026,08:40:00,08:45:00,00:05:00,APP Movil,Falla de Infraestructura,Apertura de Cuentas,Almacenamiento,Baja,Media
+INC-2026-0388,23/09/2026,14:53:00,15:11:00,00:18:00,POS,Falla de Infraestructura,Pagos,Almacenamiento,Media,Media
+INC-2026-0389,23/09/2026,15:15:00,15:36:00,00:21:00,APP Movil,Ciberataque,Consulta de Saldos,Seguridad,Baja,Baja
+INC-2026-0390,23/09/2026,19:37:00,21:58:00,02:21:00,APP Movil,Falla de Infraestructura,Pagos,Base de Datos,Baja,Baja
+INC-2026-0391,24/09/2026,14:39:00,19:06:00,04:27:00,Agencias,Ciberataque,Pagos,Redes,Alta,Alta
+INC-2026-0392,24/09/2026,18:24:00,19:16:00,00:52:00,ATM,Mantenimiento no planificado,Retiro de Efectivo,Servidores,Baja,Baja
+INC-2026-0393,25/09/2026,08:01:00,12:11:00,04:10:00,Web Banking,Error de Aplicacion,Prestamos,Servidores,Baja,Baja
+INC-2026-0394,25/09/2026,13:24:00,20:05:00,06:41:00,Agentes,Ciberataque,Consulta de Saldos,Servidores,Alta,Extrema
+INC-2026-0395,26/09/2026,11:49:00,12:20:00,00:31:00,Agentes,Error de Aplicacion,Consulta de Saldos,Base de Datos,Alta,Extrema
+INC-2026-0396,27/09/2026,13:09:00,14:49:00,01:40:00,APP Movil,Ciberataque,Apertura de Cuentas,Seguridad,Media,Media
+INC-2026-0397,27/09/2026,16:43:00,16:55:00,00:12:00,Agentes,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Baja,Media
+INC-2026-0398,28/09/2026,19:34:00,20:14:00,00:40:00,Agencias,Error de Aplicacion,Prestamos,Servidores,Media,Alta
+INC-2026-0399,29/09/2026,08:47:00,11:36:00,02:49:00,APP Movil,Ciberataque,Consulta de Saldos,Redes,Media,Media
+INC-2026-0400,30/09/2026,13:24:00,16:41:00,03:17:00,APP Movil,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Media,Alta
+INC-2026-0401,30/09/2026,21:47:00,22:38:00,00:51:00,Agentes,Falla de Red,Retiro de Efectivo,Redes,Baja,Media
+INC-2026-0402,01/10/2026,13:28:00,13:55:00,00:27:00,APP Movil,Falla de Infraestructura,Pagos,Servidores,Media,Alta
+INC-2026-0403,01/10/2026,15:24:00,15:56:00,00:32:00,Core Bancario,Error de Aplicacion,Prestamos,Middleware,Media,Baja
+INC-2026-0404,03/10/2026,19:44:00,01:42:00,05:58:00,Agentes,Error de Aplicacion,Retiro de Efectivo,Middleware,Media,Alta
+INC-2026-0405,04/10/2026,03:18:00,04:32:00,01:14:00,ATM,Ciberataque,Retiro de Efectivo,Seguridad,Media,Baja
+INC-2026-0406,04/10/2026,08:16:00,10:03:00,01:47:00,Web Banking,Error de Aplicacion,Prestamos,Servidores,Alta,Alta
+INC-2026-0407,04/10/2026,14:02:00,15:52:00,01:50:00,Agentes,Falla de Infraestructura,Transferencias,Base de Datos,Media,Alta
+INC-2026-0408,05/10/2026,00:50:00,01:21:00,00:31:00,APP Movil,Ciberataque,Pagos,Servidores,Alta,Media
+INC-2026-0409,05/10/2026,13:06:00,19:13:00,06:07:00,APP Movil,Error de Aplicacion,Pagos,Base de Datos,Alta,Alta
+INC-2026-0410,05/10/2026,19:11:00,06:25:00,11:14:00,ATM,Ciberataque,Consulta de Saldos,Servidores,Alta,Alta
+INC-2026-0411,06/10/2026,13:30:00,16:20:00,02:50:00,APP Movil,Falla de Infraestructura,Transferencias,Almacenamiento,Alta,Extrema
+INC-2026-0412,07/10/2026,19:41:00,20:11:00,00:30:00,Core Bancario,Error de Aplicacion,Prestamos,Middleware,Baja,Baja
+INC-2026-0413,08/10/2026,19:40:00,20:36:00,00:56:00,ATM,Falla de Infraestructura,Retiro de Efectivo,Almacenamiento,Media,Baja
+INC-2026-0414,08/10/2026,19:48:00,22:03:00,02:15:00,POS,Falla de Red,Pagos,Redes,Alta,Extrema
+INC-2026-0415,09/10/2026,14:23:00,18:13:00,03:50:00,Agencias,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Media,Baja
+INC-2026-0416,10/10/2026,20:20:00,03:07:00,06:47:00,Agencias,Mantenimiento no planificado,Pagos,Almacenamiento,Alta,Alta
+INC-2026-0417,11/10/2026,07:06:00,11:23:00,04:17:00,Core Bancario,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Alta,Media
+INC-2026-0418,12/10/2026,07:57:00,11:17:00,03:20:00,APP Movil,Ciberataque,Consulta de Saldos,Servidores,Media,Alta
+INC-2026-0419,12/10/2026,23:20:00,02:01:00,02:41:00,Agentes,Mantenimiento no planificado,Pagos,Base de Datos,Alta,Alta
+INC-2026-0420,13/10/2026,07:06:00,08:29:00,01:23:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Alta,Alta
+INC-2026-0421,13/10/2026,19:28:00,01:14:00,05:46:00,ATM,Mantenimiento no planificado,Consulta de Saldos,Almacenamiento,Alta,Extrema
+INC-2026-0422,14/10/2026,08:00:00,10:37:00,02:37:00,APP Movil,Falla de Red,Pagos,Redes,Alta,Extrema
+INC-2026-0423,14/10/2026,08:18:00,12:23:00,04:05:00,Agencias,Error de Aplicacion,Pagos,Base de Datos,Media,Media
+INC-2026-0424,14/10/2026,16:35:00,18:16:00,01:41:00,APP Movil,Falla de Infraestructura,Pagos,Almacenamiento,Media,Media
+INC-2026-0425,15/10/2026,04:20:00,10:49:00,06:29:00,Agencias,Ciberataque,Apertura de Cuentas,Redes,Alta,Alta
+INC-2026-0426,17/10/2026,06:05:00,11:20:00,05:15:00,Agentes,Mantenimiento no planificado,Consulta de Saldos,Base de Datos,Alta,Extrema
+INC-2026-0427,17/10/2026,11:40:00,12:12:00,00:32:00,ATM,Mantenimiento no planificado,Consulta de Saldos,Redes,Baja,Baja
+INC-2026-0428,17/10/2026,14:52:00,15:53:00,01:01:00,Core Bancario,Falla de Red,Transferencias,Redes,Media,Alta
+INC-2026-0429,17/10/2026,20:11:00,20:55:00,00:44:00,Web Banking,Error de Aplicacion,Pagos,Middleware,Alta,Media
+INC-2026-0430,18/10/2026,11:10:00,12:00:00,00:50:00,APP Movil,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0431,18/10/2026,12:23:00,14:27:00,02:04:00,Core Bancario,Error de Aplicacion,Retiro de Efectivo,Base de Datos,Media,Baja
+INC-2026-0432,19/10/2026,11:26:00,12:35:00,01:09:00,Core Bancario,Error de Aplicacion,Retiro de Efectivo,Servidores,Baja,Baja
+INC-2026-0433,19/10/2026,18:05:00,20:54:00,02:49:00,APP Movil,Falla de Red,Consulta de Saldos,Redes,Baja,Media
+INC-2026-0434,19/10/2026,20:10:00,00:16:00,04:06:00,Core Bancario,Ciberataque,Consulta de Saldos,Seguridad,Media,Alta
+INC-2026-0435,20/10/2026,13:27:00,16:17:00,02:50:00,APP Movil,Ciberataque,Consulta de Saldos,Seguridad,Alta,Alta
+INC-2026-0436,21/10/2026,15:50:00,16:20:00,00:30:00,APP Movil,Falla de Red,Consulta de Saldos,Redes,Media,Extrema
+INC-2026-0437,22/10/2026,12:55:00,14:12:00,01:17:00,APP Movil,Falla de Infraestructura,Apertura de Cuentas,Almacenamiento,Baja,Media
+INC-2026-0438,23/10/2026,09:34:00,14:30:00,04:56:00,Agencias,Ciberataque,Transferencias,Seguridad,Media,Media
+INC-2026-0439,23/10/2026,13:05:00,13:26:00,00:21:00,ATM,Error de Aplicacion,Consulta de Saldos,Middleware,Baja,Media
+INC-2026-0440,24/10/2026,11:27:00,12:59:00,01:32:00,ATM,Falla de Infraestructura,Consulta de Saldos,Almacenamiento,Baja,Baja
+INC-2026-0441,25/10/2026,21:52:00,22:53:00,01:01:00,POS,Ciberataque,Pagos,Redes,Media,Media
+INC-2026-0442,26/10/2026,07:49:00,11:15:00,03:26:00,Core Bancario,Falla de Red,Consulta de Saldos,Redes,Alta,Alta
+INC-2026-0443,26/10/2026,07:58:00,11:54:00,03:56:00,Agencias,Error de Aplicacion,Apertura de Cuentas,Servidores,Media,Media
+INC-2026-0444,26/10/2026,09:16:00,09:47:00,00:31:00,Agencias,Ciberataque,Transferencias,Redes,Baja,Baja
+INC-2026-0445,26/10/2026,17:58:00,02:10:00,08:12:00,APP Movil,Falla de Infraestructura,Consulta de Saldos,Servidores,Alta,Alta
+INC-2026-0446,27/10/2026,12:04:00,14:10:00,02:06:00,ATM,Falla de Red,Retiro de Efectivo,Redes,Media,Media
+INC-2026-0447,28/10/2026,15:02:00,18:04:00,03:02:00,APP Movil,Error de Aplicacion,Apertura de Cuentas,Middleware,Media,Alta
+INC-2026-0448,29/10/2026,08:15:00,09:52:00,01:37:00,POS,Error de Aplicacion,Pagos,Base de Datos,Media,Alta
+INC-2026-0449,29/10/2026,10:59:00,12:38:00,01:39:00,Agentes,Error de Aplicacion,Retiro de Efectivo,Middleware,Alta,Alta
+INC-2026-0450,30/10/2026,17:21:00,06:22:00,13:01:00,APP Movil,Falla de Red,Apertura de Cuentas,Redes,Alta,Alta
+INC-2026-0451,31/10/2026,09:38:00,10:22:00,00:44:00,Agentes,Falla de Infraestructura,Transferencias,Base de Datos,Baja,Baja
+INC-2026-0452,31/10/2026,15:55:00,17:00:00,01:05:00,ATM,Ciberataque,Consulta de Saldos,Seguridad,Baja,Baja
+INC-2026-0453,01/11/2026,09:43:00,11:58:00,02:15:00,ATM,Ciberataque,Retiro de Efectivo,Seguridad,Baja,Media
+INC-2026-0454,01/11/2026,09:55:00,14:21:00,04:26:00,Web Banking,Ciberataque,Consulta de Saldos,Seguridad,Alta,Alta
+INC-2026-0455,01/11/2026,22:54:00,00:16:00,01:22:00,APP Movil,Ciberataque,Transferencias,Seguridad,Alta,Alta
+INC-2026-0456,02/11/2026,09:34:00,11:06:00,01:32:00,ATM,Falla de Infraestructura,Consulta de Saldos,Almacenamiento,Baja,Media
+INC-2026-0457,02/11/2026,10:21:00,10:54:00,00:33:00,APP Movil,Mantenimiento no planificado,Consulta de Saldos,Base de Datos,Baja,Baja
+INC-2026-0458,02/11/2026,17:53:00,20:39:00,02:46:00,Agentes,Falla de Infraestructura,Consulta de Saldos,Base de Datos,Media,Alta
+INC-2026-0459,02/11/2026,20:06:00,21:35:00,01:29:00,APP Movil,Ciberataque,Consulta de Saldos,Seguridad,Baja,Baja
+INC-2026-0460,03/11/2026,08:22:00,08:49:00,00:27:00,Web Banking,Falla de Infraestructura,Prestamos,Almacenamiento,Baja,Baja
+INC-2026-0461,04/11/2026,08:38:00,11:20:00,02:42:00,Core Bancario,Ciberataque,Retiro de Efectivo,Redes,Alta,Alta
+INC-2026-0462,04/11/2026,09:36:00,11:47:00,02:11:00,APP Movil,Error de Aplicacion,Pagos,Middleware,Baja,Media
+INC-2026-0463,04/11/2026,13:47:00,16:33:00,02:46:00,Agentes,Falla de Red,Transferencias,Redes,Alta,Alta
+INC-2026-0464,05/11/2026,08:24:00,09:09:00,00:45:00,Agencias,Falla de Infraestructura,Retiro de Efectivo,Almacenamiento,Baja,Baja
+INC-2026-0465,05/11/2026,11:19:00,15:11:00,03:52:00,Agencias,Error de Aplicacion,Apertura de Cuentas,Base de Datos,Media,Media
+INC-2026-0466,05/11/2026,16:05:00,17:35:00,01:30:00,Agentes,Falla de Infraestructura,Consulta de Saldos,Servidores,Alta,Alta
+INC-2026-0467,05/11/2026,17:46:00,21:58:00,04:12:00,APP Movil,Mantenimiento no planificado,Pagos,Base de Datos,Media,Baja
+INC-2026-0468,06/11/2026,08:14:00,09:50:00,01:36:00,Core Bancario,Error de Aplicacion,Prestamos,Servidores,Media,Baja
+INC-2026-0469,06/11/2026,18:09:00,19:27:00,01:18:00,APP Movil,Error de Aplicacion,Apertura de Cuentas,Middleware,Media,Baja
+INC-2026-0470,07/11/2026,22:30:00,00:52:00,02:22:00,Agentes,Ciberataque,Consulta de Saldos,Seguridad,Media,Media
+INC-2026-0471,08/11/2026,21:23:00,22:26:00,01:03:00,APP Movil,Mantenimiento no planificado,Pagos,Middleware,Baja,Baja
+INC-2026-0472,09/11/2026,08:36:00,12:27:00,03:51:00,Core Bancario,Falla de Red,Consulta de Saldos,Redes,Alta,Extrema
+INC-2026-0473,09/11/2026,10:01:00,11:49:00,01:48:00,POS,Falla de Infraestructura,Pagos,Servidores,Alta,Alta
+INC-2026-0474,09/11/2026,13:14:00,13:37:00,00:23:00,Agentes,Error de Aplicacion,Transferencias,Middleware,Baja,Media
+INC-2026-0475,10/11/2026,09:27:00,10:24:00,00:57:00,Agencias,Error de Aplicacion,Transferencias,Middleware,Media,Media
+INC-2026-0476,10/11/2026,11:07:00,12:10:00,01:03:00,Core Bancario,Mantenimiento no planificado,Pagos,Base de Datos,Baja,Media
+INC-2026-0477,12/11/2026,20:01:00,23:09:00,03:08:00,ATM,Falla de Red,Consulta de Saldos,Redes,Alta,Extrema
+INC-2026-0478,13/11/2026,16:04:00,18:49:00,02:45:00,Agencias,Mantenimiento no planificado,Retiro de Efectivo,Servidores,Baja,Media
+INC-2026-0479,13/11/2026,17:41:00,23:23:00,05:42:00,APP Movil,Ciberataque,Consulta de Saldos,Seguridad,Alta,Extrema
+INC-2026-0480,15/11/2026,07:40:00,14:30:00,06:50:00,ATM,Falla de Infraestructura,Retiro de Efectivo,Base de Datos,Media,Alta
+INC-2026-0481,15/11/2026,14:12:00,14:25:00,00:13:00,ATM,Error de Aplicacion,Consulta de Saldos,Middleware,Baja,Baja
+INC-2026-0482,15/11/2026,17:06:00,18:19:00,01:13:00,Web Banking,Error de Aplicacion,Consulta de Saldos,Base de Datos,Media,Media
+INC-2026-0483,16/11/2026,11:38:00,12:15:00,00:37:00,APP Movil,Falla de Red,Transferencias,Redes,Media,Alta
+INC-2026-0484,17/11/2026,04:33:00,05:31:00,00:58:00,Agencias,Falla de Infraestructura,Pagos,Almacenamiento,Media,Extrema
+INC-2026-0485,19/11/2026,09:57:00,10:46:00,00:49:00,APP Movil,Mantenimiento no planificado,Pagos,Redes,Baja,Baja
+INC-2026-0486,19/11/2026,11:43:00,12:28:00,00:45:00,APP Movil,Falla de Infraestructura,Consulta de Saldos,Almacenamiento,Media,Media
+INC-2026-0487,19/11/2026,22:29:00,02:52:00,04:23:00,Agencias,Falla de Red,Transferencias,Redes,Media,Baja
+INC-2026-0488,21/11/2026,15:25:00,15:36:00,00:11:00,Agencias,Falla de Red,Retiro de Efectivo,Redes,Media,Media
+INC-2026-0489,22/11/2026,11:34:00,12:10:00,00:36:00,APP Movil,Falla de Red,Consulta de Saldos,Redes,Baja,Baja
+INC-2026-0490,22/11/2026,17:25:00,17:37:00,00:12:00,Agentes,Error de Aplicacion,Pagos,Base de Datos,Baja,Media
+INC-2026-0491,23/11/2026,11:40:00,12:36:00,00:56:00,ATM,Ciberataque,Retiro de Efectivo,Servidores,Baja,Media
+INC-2026-0492,23/11/2026,16:31:00,18:03:00,01:32:00,APP Movil,Mantenimiento no planificado,Pagos,Middleware,Alta,Alta
+INC-2026-0493,25/11/2026,13:35:00,15:20:00,01:45:00,ATM,Ciberataque,Retiro de Efectivo,Redes,Alta,Alta
+INC-2026-0494,25/11/2026,17:33:00,20:18:00,02:45:00,POS,Falla de Red,Pagos,Redes,Media,Media
+INC-2026-0495,26/11/2026,08:35:00,09:23:00,00:48:00,Agencias,Falla de Red,Prestamos,Redes,Media,Alta
+INC-2026-0496,27/11/2026,03:02:00,03:36:00,00:34:00,APP Movil,Falla de Infraestructura,Apertura de Cuentas,Base de Datos,Baja,Media
+INC-2026-0497,27/11/2026,09:06:00,11:25:00,02:19:00,Core Bancario,Error de Aplicacion,Pagos,Servidores,Alta,Alta
+INC-2026-0498,27/11/2026,09:10:00,16:42:00,07:32:00,POS,Error de Aplicacion,Pagos,Middleware,Alta,Alta
+INC-2026-0499,27/11/2026,10:46:00,11:50:00,01:04:00,Agentes,Mantenimiento no planificado,Retiro de Efectivo,Base de Datos,Baja,Media
+INC-2026-0500,29/11/2026,17:50:00,19:33:00,01:43:00,Agentes,Falla de Infraestructura,Retiro de Efectivo,Servidores,Media,Alta
